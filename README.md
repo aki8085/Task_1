@@ -10,20 +10,19 @@
 ## Folder Structure
 
 ```
-Python_Task_01_YourName/
+Python_Task_01_Akhil_Vargise_S/
 │
-├── system_info.py              # Part B — Personal system info display
-├── user_input.py               # Part C — User input & formatted output
-├── calculator.py               # Part D — Basic arithmetic calculator
-├── system_details.py           # Part E — Live OS/Python system details
+├── system_info.py             
+├── user_input.py               
+├── calculator.py            
+├── system_details.py          
+├── screenshot_python_version.png   
+├── screenshot_system_info.png      
+├── screenshot_user_input.png      
+├── screenshot_calculator.png      
+├── screenshot_system_details.png  
 │
-├── screenshot_python_version.png   # python --version output
-├── screenshot_system_info.png      # Part B output
-├── screenshot_user_input.png       # Part C output
-├── screenshot_calculator.png       # Part D output
-├── screenshot_system_details.png   # Part E output
-│
-└── README.md                   # This file
+└── README.md                 
 ```
 
 ---
